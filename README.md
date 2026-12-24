@@ -8,7 +8,7 @@ In words: take the integer vectors with n + 1 coordinates and coordinate sum 0, 
 
 > **Status.** **Not peer reviewed. No Lean proof.** The proof is by hand (in the paper) and was confirmed by one independent re-derivation, with numerical controls; that re-derivation was also made by AI.
 > *Overlap with known results.* If N is prime (n = 6, 12, 14, 15, 20, 21, 33, 38, 54, 57 above), the result follows from Theorem 19 of Horak–Kim ([arXiv:1603.00051](https://arxiv.org/abs/1603.00051)) together with Theorem 3.1 of Kovačević ([arXiv:1409.5276](https://arxiv.org/abs/1409.5276)) and known results on planar difference sets; nothing is claimed as new there. For *linear* codes the nonexistence was known for all the listed n (Kovačević; Gordon 1994).
-> *Novelty.* For composite N (n = 10, 26, 34, 35, 39, 40, 42, 51) and nonlinear codes we found no such statement in the literature we could read, and we do not claim that it is new. Not checked: the original paper of Szegedy (1998), MathSciNet and zbMATH. Of Zhou ([arXiv:2509.23752](https://arxiv.org/abs/2509.23752)) and Tan–Zhang ([arXiv:2609.26576](https://arxiv.org/abs/2609.26576)) we know only the abstracts.
+> *Novelty.* For composite N (n = 10, 26, 34, 35, 39, 40, 42, 51) and nonlinear codes we found no such statement in the literature we could read, and we do not claim that it is new. Not checked: the original paper of Szegedy (1998), MathSciNet and zbMATH. Zhou ([arXiv:2509.23752](https://arxiv.org/abs/2509.23752), tiles of prime size are spectral) and Tan–Zhang ([arXiv:2609.26576](https://arxiv.org/abs/2609.26576), tiles of size 2q or 9 have a periodic tiling complement; read in part) do not treat A_n or a norm condition; Tan–Zhang also use spectral measures of invariant measures.
 > Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction.
 
 ## Terms
@@ -90,5 +90,5 @@ Paper and text: CC BY 4.0 (attribution required). Code: MIT. See [`LICENSE`](LIC
 - M. Kovačević, Sidon sets, difference sets, and codes in A_n lattices, [arXiv:1409.5276](https://arxiv.org/abs/1409.5276).
 - T. Y. Lam and K. H. Leung, On vanishing sums for roots of unity, [arXiv:math/9511209](https://arxiv.org/abs/math/9511209).
 - M. Szegedy, Algorithms to tile the infinite grid with finite clusters, *Proc. 39th FOCS* (1998), 137–147 (not read).
-- Tan and Zhang, preprint, 2026, [arXiv:2609.26576](https://arxiv.org/abs/2609.26576) (abstract only).
-- W. Zhou, Spectrality of prime size tiles, [arXiv:2509.23752](https://arxiv.org/abs/2509.23752) (abstract only).
+- H. Tan and Y. Zhang, Periodic tilings of cardinality twice a prime or nine in arbitrary dimension, [arXiv:2609.26576](https://arxiv.org/abs/2609.26576) (read in part).
+- W. Zhou, Spectrality of prime size tiles, [arXiv:2509.23752](https://arxiv.org/abs/2509.23752).
