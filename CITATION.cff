@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below (attribution is required)."
+title: "Nonexistence of 1-perfect codes in the root lattice A_n for some n"
+type: software
+authors:
+  - family-names: "Kobayashi"
+    given-names: "Yudai"
+    alias: "yudaikobayashi"
+abstract: "A 1-perfect code in the root lattice A_n is a set T such that the balls of radius 1 centred at T tile A_n; T need not be a lattice. Let N = n^2+n+1 be the size of the ball. If N is a prime power or a product of two different primes and A_n has a 1-perfect code, then for every prime p' dividing N there is an alpha in Z[zeta_{p'^b}], for some b >= 1, with alpha times its complex conjugate equal to n. Hence there is no 1-perfect code, linear or nonlinear, in A_n for n = 6, 10, 12, 14, 15, 20, 21, 26, 33, 34, 35, 38, 39, 40, 42, 51, 54, 57. For prime N this already follows from results of Horak and Kim and of Kovacevic. Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed."
+date-released: 2026-12-25
+url: "https://github.com/yudaikobayashi/perfect-codes-root-lattice-a-n"
+repository-code: "https://github.com/yudaikobayashi/perfect-codes-root-lattice-a-n"
+license:
+  - "CC-BY-4.0"
+  - "MIT"
+keywords:
+  - "perfect code"
+  - "root lattice"
+  - "tiling by translates"
+  - "planar difference set"
+  - "vanishing sums of roots of unity"
+preferred-citation:
+  type: generic
+  title: "Nonexistence of 1-perfect codes in the root lattice A_n for some n"
+  authors:
+    - family-names: "Kobayashi"
+      given-names: "Yudai"
+  year: 2026
+  url: "https://github.com/yudaikobayashi/perfect-codes-root-lattice-a-n"
+  notes: "Not peer reviewed"

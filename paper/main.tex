@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Nonexistence of 1-perfect codes in the root lattice A\_n for some n},pdfauthor={Yudai Kobayashi},pdfsubject={Combinatorics; tilings and perfect codes},pdfkeywords={perfect code, root lattice, tiling by translates, planar difference set, vanishing sums of roots of unity, spectral measure}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\repourl}{https://github.com/yudaikobayashi/perfect-codes-root-lattice-a-n}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\T}{\mathbb T}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ord}{\mathrm{ord}}
+
+\title{Nonexistence of $1$-perfect codes in the root lattice $A_n$ for some $n$}
+\author{Yudai Kobayashi}
+\date{December 2026\\[4pt]\small Not peer reviewed. \url{\repourl}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A $1$-perfect code in the root lattice $A_n$ is a set $T$ such that the balls of radius $1$ (a point and its $n(n+1)$ neighbours) centred at the points of $T$ tile $A_n$. The code need not be a lattice. Let $N=n^2+n+1$ be the size of the ball. We show: if $N$ is a prime power or a product of two different primes and $A_n$ has a $1$-perfect code, then for every prime $p'$ dividing $N$ the equation $\alpha\bar\alpha=n$ has a solution $\alpha\in\Z[\zeta_{p'^b}]$ for some $b\ge1$. This is the kind of condition that is known for planar difference sets, that is, for linear codes. It follows that there is no $1$-perfect code, linear or nonlinear, in $A_n$ for $n=6$, $10$, $12$, $14$, $15$, $20$, $21$, $26$, $33$, $34$, $35$, $38$, $39$, $40$, $42$, $51$, $54$, $57$. For prime $N$ this already follows from known results of Horak and Kim and of Kova\v cevi\'c.
+\end{abstract}
+
+\noindent{\sloppy\textbf{How to cite.} Y.~Kobayashi, \emph{Nonexistence of $1$-perfect codes in the root lattice $A_n$ for some $n$}, 2026, \url{\repourl} (not peer reviewed).\par}
+
+\section{Results}
+
+Let $d\ge3$, $n=d-1$, and
+\[
+L=A_{n}=\{v\in\Z^d:\ v_1+\dots+v_d=0\},\qquad
+\Lambda=\Lambda_d=\{0\}\cup\{e_k-e_l:\ 1\le k,l\le d,\ k\ne l\}.
+\]
+With the metric $\frac12\|x-y\|_1$ on $A_n$, the set $\Lambda$ is the ball of radius $1$ around $0$. It has
+\[
+N=d^2-d+1=n^2+n+1
+\]
+elements. For $S,T\subset L$ we write $S\oplus T=L$ if every $x\in L$ is $s+t$ with $s\in S$, $t\in T$ in exactly one way. A \emph{$1$-perfect code} in $A_n$ is a set $T$ with $\Lambda\oplus T=L$, that is, a tiling of $A_n$ by translates of $\Lambda$. The code is \emph{linear} if $T$ is a subgroup. In this paper $T$ is an arbitrary subset; it is not assumed to be a lattice or to be periodic. We write $\zeta_m$ for a primitive $m$-th root of unity.
+
+\begin{theorem}\label{t:U}
+Let $N=d^2-d+1$ be a prime power or a product of two different primes. If $A_{d-1}$ is tiled by translates of $\Lambda_d$, then for every prime $p'\mid N$ there are $b\ge1$ and $\alpha\in\Z[\zeta_{p'^b}]$ with
+\[
+\alpha\bar\alpha=d-1 .
+\]
+\end{theorem}
+
+For a prime $\ell$ let $v_\ell$ be the $\ell$-adic valuation, and for $\ell\ne p'$ let $\ord_{p'}(\ell)$ be the multiplicative order of $\ell$ modulo $p'$.
+
+\begin{corollary}\label{c:mann}
+Let $n\ge2$ and let $N=n^2+n+1$ be a prime power or a product of two different primes. Suppose that there are a prime $p'\mid N$ and a prime $\ell$ such that $v_\ell(n)$ is odd and $\ord_{p'}(\ell)$ is even. Then there is no $1$-perfect code in $A_n$, linear or nonlinear. For $n\le59$ this applies exactly to
+\[
+n=6,\,10,\,12,\,14,\,15,\,20,\,21,\,26,\,33,\,34,\,35,\,38,\,39,\,40,\,42,\,51,\,54,\,57 .
+\]
+\end{corollary}
+
+The data are in Table~\ref{tab}. For the other $n\le59$ that are not prime powers:
+\begin{itemize}
+\item $n=18,24,28,36,44,45,48,50,52,56$: $N$ is a prime power or a product of two primes, but Corollary~\ref{c:mann} does not apply. For $n=24$ and $n=50$, where $N$ is prime, nonexistence follows from the known results quoted below. For the other eight we do not know whether a nonlinear code exists.
+\item $n=22,30,46,55,58$: $N$ is not of the form required in Theorem~\ref{t:U}, and the theorem says nothing.
+\end{itemize}
+If $n$ is a prime power there is a linear $1$-perfect code, from Singer's difference sets \cite{Kov}.
+
+\medskip
+\emph{Linear codes and difference sets.} A \emph{planar difference set} of order $n$ is a set of $n+1$ elements in a group of order $N$ whose differences represent every non-zero element exactly once. Kova\v cevi\'c \cite[Theorem~3.1]{Kov} proved that $A_n$ has a linear $1$-perfect code if and only if there is an abelian planar difference set of order $n$; if $N$ is squarefree, the group is cyclic. Gordon \cite{Gor} verified that abelian planar difference sets of order $n\le2\,000\,000$ exist only for prime powers $n$. So for all $n$ mentioned above that are not prime powers the nonexistence of \emph{linear} codes was known, and the content of Corollary~\ref{c:mann} is the nonlinear case. Kova\v cevi\'c mentions, after his Conjecture~3.2, the stronger conjecture that nonlinear $1$-perfect codes also exist only if $n$ is a prime power.
+
+\medskip
+\emph{Relation to earlier work.}
+\begin{itemize}
+\item \emph{$N$ prime: known.} Let $V$ be a finite set of prime size in $\Z^m$ that contains $0$ and generates $\Z^m$. Horak and Kim \cite[Theorem~19]{HK} proved that $\Z^m$ is tiled by translates of $V$ if and only if it has a lattice tiling by $V$. The set $\Lambda_d$ generates $A_{d-1}$. So if $N$ is prime, this theorem and \cite[Theorem~3.1]{Kov} together show that a $1$-perfect code in $A_n$ exists if and only if a cyclic planar difference set of order $n$ exists. We claim nothing new for prime $N$; this concerns $n=6,12,14,15,20,21,33,38,54,57$ in Corollary~\ref{c:mann}. Horak and Kim also show that for a tile $V$ of prime size $q$ the vectors $q(v-w)$, $v,w\in V$, are periods of every tiling \cite[Theorem~16]{HK}, and attribute this statement to Szegedy \cite{Sze}, whose paper we could not read.
+\item \emph{Common zeros.} For a tile $V$ of arbitrary size, Horak and Kim \cite[Theorem~14]{HK} show that the polynomials $Q_V(x_1^a,\dots,x_m^a)$, for all $a$ relatively prime to $|V|$, have a common zero in $(\mathbb C\setminus\{0\})^m$. We need common zeros on the unit torus, with an additional property (Proposition~\ref{p:V}), and obtain them in a different way.
+\item \emph{$N$ composite.} This concerns $n=10,26,34,35,39,40,42,51$. In what we could read we found no statement of Theorem~\ref{t:U} or Corollary~\ref{c:mann} for composite $N$. This is not a claim that they are new. We could not check Szegedy's paper \cite{Sze}, MathSciNet and zbMATH; of Zhou \cite{Zho} and of Tan and Zhang \cite{TZ}, which are about related questions on tiles of prime size and of sizes $2q$ and $9$, we know only the abstracts.
+\item \emph{Tools.} The dilation lemma (Lemma~\ref{l:dil}(a)) and the theorem of Lam and Leung on vanishing sums of roots of unity \cite{LL} are standard. The last step is the usual argument for difference sets that goes back to Mann.
+\end{itemize}
+
+\emph{Projective planes.} By the result of Kova\v cevi\'c, linear $1$-perfect codes in $A_n$ are equivalent to abelian planar difference sets (for squarefree $N$: cyclic ones), hence to projective planes of order $n$ with an abelian collineation group acting regularly on the points. Theorem~\ref{t:U} and Corollary~\ref{c:mann} say nothing about the existence or nonexistence of projective planes of any order; the linear case concerns only planes of this special kind, which for the orders in Corollary~\ref{c:mann} were already excluded by \cite{Gor}.
+
+\medskip
+\emph{Status.} The proof is by hand. It was re-derived independently once, step by step, together with numerical controls (Section~\ref{s:ctl}); the re-derivation, like most derivations and programs, was made by AI (Claude, Anthropic) under the author's direction. There is no peer review and no formal (Lean) proof.
+
+\section{Tilings, dilations and a spectral measure}
+
+The dual group of $L$ is $\widehat L=\T^d/\T$, where $\T$ is the unit circle, embedded diagonally: $\xi=(\xi_1,\dots,\xi_d)$ gives the character $\chi_\xi(v)=\prod_k\xi_k^{v_k}$. For $r\ge1$ put
+\begin{equation}\label{e:F}
+F_\xi(r)=\sum_{\lambda\in\Lambda}\chi_\xi(r\lambda)=\Bigl|\sum_{k=1}^d\xi_k^r\Bigr|^2-(d-1),
+\end{equation}
+a real number, and
+\[
+\Sigma_d=\{\xi\in\T^d/\T:\ F_\xi(r)=0\ \text{for all }r\ge1\text{ with }\gcd(r,N)=1\}.
+\]
+For the trivial character, $F_1(r)=N$, so it is not in $\Sigma_d$.
+
+\begin{lemma}\label{l:dil}
+Let $\Lambda\oplus T=L$.
+\begin{enumerate}
+\item[(a)] If $r\ge1$ and $\gcd(r,N)=1$, then $r\Lambda\oplus T=L$.
+\item[(b)] If $q$ is a prime divisor of $N$, then for every $x\in L$ the number of $\lambda\in\Lambda$ with $x-q\lambda\in T$ is divisible by $q$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $S\subset L$ be a set of $N$ elements with $S\oplus T=L$, that is, $1_S*1_T=1$, and let $p$ be a prime. In the group ring $\Z[L]$ we have $1_S^{*p}=1_{pS}+p\,g$ with $g$ integer-valued and finitely supported ($L$ is torsion-free, so the elements $ps$ are different). Convolving with $1_T$ gives
+\[
+h:=1_{pS}*1_T=N^{p-1}-p\,(g*1_T).
+\]
+If $p\mid N$, then $h\equiv0\pmod p$ everywhere; with $S=\Lambda$, $p=q$ this is (b). Let $p\nmid N$. Then $h\equiv1\pmod p$ and $h\ge0$, so $h\ge1$. On the other hand $1_S*h=1_{pS}*(1_S*1_T)=N$. So for every $x$ the $N$ values $h(x-s)$, $s\in S$, are at least $1$ and have sum $N$; hence $h=1$, that is, $pS\oplus T=L$. Starting with $S=\Lambda$ and repeating this for the prime factors of $r$ gives (a).
+\end{proof}
+
+\begin{proposition}\label{p:V}
+Let $\Lambda\oplus T=L$. For every prime $q\mid N$ there is a $\xi\in\Sigma_d$ with $F_\xi(q)\ne0$. In particular $\Sigma_d\ne\emptyset$.
+\end{proposition}
+
+\begin{proof}
+Let $\Omega\subset\{0,1\}^L$ be the closure of the set of translates of $1_T$. The statements of Lemma~\ref{l:dil} say, for each $x$, something about finitely many coordinates, so they hold for all $\omega\in\Omega$: for all $x\in L$,
+\begin{equation}\label{e:om}
+\sum_{\lambda}\omega(x-r\lambda)=1\quad(\gcd(r,N)=1),\qquad
+\sum_{\lambda}\omega(x-q\lambda)\equiv0\pmod q .
+\end{equation}
+The compact space $\Omega$ is invariant under translations, and $L$ is abelian, so there is a translation-invariant probability measure $\mu$ on $\Omega$. Let $U_v$ be the unitary operators on $L^2(\Omega,\mu)$ given by $(U_vg)(\omega)=g(\omega(\cdot-v))$, and let $f(\omega)=\omega(0)$. Then $(U_vf)(\omega)=\omega(-v)$, and \eqref{e:om} with $x=0$ gives
+\begin{equation}\label{e:U}
+\sum_\lambda U_{r\lambda}f=1\quad(\gcd(r,N)=1),\qquad
+\sum_\lambda (U_{q\lambda}f)(\omega)\equiv0\pmod q\ \text{ for every }\omega\in\Omega.
+\end{equation}
+
+Let $\sigma$ be the spectral measure of $f$, the positive measure on $\widehat L$ with $\langle U_vf,f\rangle=\int\chi_\xi(v)\,d\sigma(\xi)$. For finitely many coefficients $c_v$ it satisfies $\|\sum c_vU_vf\|^2=\int|\sum c_v\chi_\xi(v)|^2d\sigma$. Integrating \eqref{e:U} for $r=1$ gives $\int f\,d\mu=1/N$, and as $f^2=f$, the total mass of $\sigma$ is $\|f\|^2=1/N$. Let $P$ be the orthogonal projection onto the invariant functions. Since $PU_v=P$, applying $P$ to \eqref{e:U} for $r=1$ gives $N\cdot Pf=1$, so $Pf=1/N$, and by the mean ergodic theorem $\sigma(\{1\})=\|Pf\|^2=1/N^2$.
+
+Let $\gcd(r,N)=1$. Then
+\[
+1=\Bigl\|\sum_\lambda U_{r\lambda}f\Bigr\|^2=\int F_\xi(r)^2\,d\sigma=N^2\cdot\frac1{N^2}+\int_{\xi\ne1}F_\xi(r)^2\,d\sigma .
+\]
+Hence $F_\xi(r)=0$ for $\sigma$-almost all $\xi\ne1$. There are countably many $r$, so $\sigma$ is concentrated on $\{1\}\cup\Sigma_d$.
+
+Suppose that $F_\xi(q)=0$ for all $\xi\in\Sigma_d$. Then $\int F_\xi(q)^2d\sigma=N^2/N^2=1$ and
+\[
+\Bigl\|\sum_\lambda U_{q\lambda}f-1\Bigr\|^2=\int F_\xi(q)^2\,d\sigma-2N\int f\,d\mu+1=1-2+1=0 .
+\]
+So $\sum_\lambda(U_{q\lambda}f)(\omega)=1$ for $\mu$-almost all $\omega$. This contradicts the second part of \eqref{e:U}.
+\end{proof}
+
+\section{Proof of Theorem~\ref{t:U} and Corollary~\ref{c:mann}}
+
+Let $\xi\in\Sigma_d$. We choose the representative with $\xi_1=1$. In the group ring $\Z[\T]$ of the (discrete) group $\T$ put
+\[
+D=\sum_{k=1}^d[\xi_k],\qquad D^*=\sum_{k=1}^d[\xi_k^{-1}],\qquad M=DD^*-(d-1)[1].
+\]
+The coefficient of $[1]$ in $M$ is $\#\{(k,l):\xi_k=\xi_l\}-(d-1)\ge1$, and the other coefficients are non-negative, so $M\in\N[\T]$. Let $\eps$ be the sum of the coefficients. Then $\eps(M)=d^2-(d-1)=N$, and by \eqref{e:F}
+\begin{equation}\label{e:FM}
+F_\xi(r)=\sum_\rho M(\rho)\rho^r .
+\end{equation}
+For a prime $p$ let $\mu_p=\sum_{\theta^p=1}[\theta]\in\Z[\T]$; we also write $\mu_p$ for the group of $p$-th roots of unity.
+
+\begin{lemma}\label{l:gr}
+If $\xi\in\Sigma_d$, then $M\prod_{p\mid N}(p-\mu_p)=0$, the product being over the primes dividing $N$.
+\end{lemma}
+
+\begin{proof}
+For $r\ge1$ the number $1-\frac1p\sum_{\theta^p=1}\theta^r$ is $1$ if $p\nmid r$ and $0$ if $p\mid r$. So for $M'=M\prod_p(p-\mu_p)$ the sum $\sum_\rho M'(\rho)\rho^r$ equals $F_\xi(r)\prod_{p\mid N}p$ if $\gcd(r,N)=1$ and $0$ otherwise. By the definition of $\Sigma_d$ it is $0$ for all $r\ge1$. The finitely many $\rho$ in the support of $M'$ are different and non-zero, so $M'=0$ (Vandermonde).
+\end{proof}
+
+We say that $\xi$ is of \emph{type} $p$ if $M=\mu_pX$ for some $X\in\N[\T]$. In that case \eqref{e:FM} gives
+\begin{equation}\label{e:type}
+F_\xi(r)=\Bigl(\sum_{\theta^p=1}\theta^r\Bigr)\Bigl(\sum_\rho X(\rho)\rho^r\Bigr)=0\quad\text{for all $r$ not divisible by $p$.}
+\end{equation}
+
+\begin{lemma}\label{l:type}
+Let $\xi\in\Sigma_d$.
+\begin{enumerate}
+\item[(a)] If $N=p^a$ is a prime power, $\xi$ is of type $p$.
+\item[(b)] If $N=pq$ with primes $p\ne q$, then $\xi$ is of type $p$ or of type $q$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) By Lemma~\ref{l:gr}, $pM=M\mu_p$. The right side is invariant under multiplication by $p$-th roots of unity, so $M$ is constant on the cosets of the group $\mu_p$, and $M=\mu_pX$ with $X\in\N[\T]$.
+
+(b) Let $H$ be the group of $pq$-th roots of unity. Write $M=\sum_\rho[\rho]m_\rho$, where $\rho$ runs over representatives of the cosets of $H$ and $m_\rho\in\N[H]$. As $\Z[\T]$ is the direct sum of the $\Z[H]$-modules $[\rho]\Z[H]$, Lemma~\ref{l:gr} gives $m_\rho(p-\mu_p)(q-\mu_q)=0$ for each $\rho$. Apply the ring homomorphism $\Z[H]\to\Z[\zeta_{pq}]$, $[h]\mapsto h$. It maps $\mu_p$ and $\mu_q$ to $0$, so $pq\sum_hm_\rho(h)h=0$: each $m_\rho$ is a vanishing sum of $pq$-th roots of unity with non-negative coefficients. By a theorem of Lam and Leung \cite[Theorem~3.3]{LL}, $m_\rho\in\mu_p\N[H]+\mu_q\N[H]$. Hence
+\[
+M=\mu_pX+\mu_qY,\qquad X,Y\in\N[\T],\qquad p\,\eps(X)+q\,\eps(Y)=\eps(M)=pq .
+\]
+So $p\mid\eps(Y)$ and $\eps(Y)\le p$, which leaves $(\eps(X),\eps(Y))=(q,0)$ or $(0,p)$. An element of $\N[\T]$ with $\eps=0$ is $0$, so $M=\mu_pX$ or $M=\mu_qY$.
+\end{proof}
+
+\begin{lemma}\label{l:alpha}
+Let $\xi\in\Sigma_d$ be of type $p'$, where $p'$ is a prime divisor of $N$. Then there are $b\ge1$ and $\alpha\in\Z[\zeta_{p'^b}]$ with $\alpha\bar\alpha=d-1$.
+\end{lemma}
+
+\begin{proof}
+Let $A$ be the subgroup of $\T$ generated by the ratios $\xi_k/\xi_l$. Since $\xi_1=1$, all $\xi_k$ are in $A$, so $D,M\in\Z[A]$. The group $A$ is finitely generated and its torsion subgroup, a finite subgroup of $\T$, is cyclic; so $A\cong\Z^s\times C_m$. We have $M=\mu_{p'}X$ and the coefficient of $[1]$ in $M$ is positive, so the support of $M$ contains the group $\mu_{p'}$. Hence $\mu_{p'}\subset A$ and $p'\mid m$. Let $p'^b$ be the exact power of $p'$ dividing $m$, so $b\ge1$, let $R=\Z[\zeta_{p'^b}]$, and let $\psi:C_m\to R^\times$ be the projection of $C_m$ onto its Sylow $p'$-subgroup, the group of $p'^b$-th roots of unity. It is the identity on $\mu_{p'}$. The homomorphism $A\to R[\Z^s]^\times$, $(z,c)\mapsto\psi(c)[z]$, extends to a ring homomorphism
+\[
+\pi:\Z[A]\to R[\Z^s].
+\]
+It satisfies $\pi(D^*)=\pi(D)^*$, where on $R[\Z^s]$ the involution $*$ is complex conjugation of the coefficients together with $[z]\mapsto[-z]$. Moreover $\pi(\mu_{p'})=\sum_{\theta^{p'}=1}\theta=0$. Since $X$ has non-negative coefficients, its support is contained in that of $M$, so $X\in\Z[A]$ and $\pi(M)=0$, that is,
+\[
+\pi(D)\,\pi(D)^*=d-1 .
+\]
+The ring $R$ is a domain. Order $\Z^s$ lexicographically. In a product of two non-zero elements of $R[\Z^s]$ the product of the highest terms and the product of the lowest terms do not cancel; so if the product has only one term, each factor has only one term. Hence $\pi(D)=\alpha[\gamma]$ with $\alpha\in R$, $\gamma\in\Z^s$, and $\alpha\bar\alpha=d-1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{t:U}]
+Let $\Lambda\oplus T=L$. If $N=p^a$, then $\Sigma_d\ne\emptyset$ by Proposition~\ref{p:V}, its points are of type $p$ by Lemma~\ref{l:type}(a), and Lemma~\ref{l:alpha} gives $\alpha$ for $p'=p$.
+
+Let $N=pq$. By Proposition~\ref{p:V} there is a $\xi\in\Sigma_d$ with $F_\xi(q)\ne0$. By \eqref{e:type} it is not of type $p$, because $p\nmid q$. So it is of type $q$ by Lemma~\ref{l:type}(b), and Lemma~\ref{l:alpha} gives $\alpha$ for $p'=q$. Exchanging $p$ and $q$ gives $\alpha$ for $p'=p$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{c:mann}]
+Suppose there is a $1$-perfect code, and let $p'$, $\ell$ be as in the corollary. By Theorem~\ref{t:U} there are $b\ge1$ and $\alpha\in\Z[\zeta_{p'^b}]$ with $\alpha\bar\alpha=n$. As $N=n^2+n+1$ is odd, $p'$ is an odd prime. As $N\equiv1\pmod n$, we have $\gcd(n,N)=1$, so $\ell\ne p'$ and $\ell$ is unramified in $\mathbb Q(\zeta_{p'^b})$.
+
+The group $(\Z/p'^b)^\times$ is cyclic, because $p'$ is odd, and $-1$ is its only element of order $2$. The order of $\ell$ modulo $p'^b$ is a multiple of $\ord_{p'}(\ell)$, so it is even, and therefore $-1$ is a power of $\ell$ modulo $p'^b$. So complex conjugation is in the decomposition group of $\ell$, and it fixes every prime ideal $\mathfrak P$ of $\Z[\zeta_{p'^b}]$ above $\ell$. Hence $v_{\mathfrak P}(\alpha\bar\alpha)=2v_{\mathfrak P}(\alpha)$ is even. But $v_{\mathfrak P}(n)=v_\ell(n)$ is odd, a contradiction.
+
+The list for $n\le59$ is computed by \texttt{mann-table.py}; see Table~\ref{tab}.
+\end{proof}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{rlrr@{\hspace{3em}}rlrr}
+\toprule
+\multicolumn{4}{c}{$N$ composite} & \multicolumn{4}{c}{$N$ prime (known)}\\
+$n$ & $N$ & $p'$ & $\ell$ & $n$ & $N$ & $p'$ & $\ell$\\
+\midrule
+10 & $3\cdot37$   & 3  & 2 & 6  & 43   & 43   & 2\\
+26 & $19\cdot37$  & 19 & 2 & 12 & 157  & 157  & 3\\
+34 & $3\cdot397$  & 3  & 2 & 14 & 211  & 211  & 2\\
+35 & $13\cdot97$  & 13 & 5 & 15 & 241  & 241  & 3\\
+39 & $7\cdot223$  & 7  & 3 & 20 & 421  & 421  & 5\\
+40 & $3\cdot547$  & 3  & 2 & 21 & 463  & 463  & 3\\
+42 & $13\cdot139$ & 13 & 2 & 33 & 1123 & 1123 & 3\\
+51 & $7\cdot379$  & 7  & 3 & 38 & 1483 & 1483 & 2\\
+   &              &    &   & 54 & 2971 & 2971 & 2\\
+   &              &    &   & 57 & 3307 & 3307 & 3\\
+\bottomrule
+\end{tabular}
+\caption{The $n\le59$ for which Corollary~\ref{c:mann} excludes $1$-perfect codes in $A_n$, with one pair $(p',\ell)$ for each.}\label{tab}
+\end{table}
+
+\begin{remark}[$n=18$ and $n=28$]\label{r:18}
+For $n=18$ we have $N=7^3$ and $18=\alpha\bar\alpha$ with $\alpha=-3(1+\zeta_7+\zeta_7^3)$, so Theorem~\ref{t:U} excludes nothing. Moreover $\Sigma_{19}$ is not empty: it contains, for every $\eta\in\T$, the point whose coordinates are $\zeta_7^2,\zeta_7^4,\zeta_7^5,\zeta_7^6$, three times each, and the seven numbers $\eta\theta$, $\theta^7=1$. For $7\nmid r$ the sum of the $r$-th powers is $-3(1+\zeta_7^r+\zeta_7^{3r})$, of absolute value $\sqrt{18}$. For $\eta=1$ this point has order $7$; it leaves open the possibility of a non-lattice tiling that is periodic modulo $7L$, that is, a tiling of $L/7L\cong\Z_7^{18}$ by the image of $\Lambda$. We have no argument against it.
+
+For $n=28$, $N=3\cdot271$, the point with coordinates $1$ ($13$ times), $\zeta_3$ ($9$ times) and $\zeta_3^2$ ($7$ times) is in $\Sigma_{29}$, since $|13+9\zeta_3+7\zeta_3^2|^2=28$.
+\end{remark}
+
+\begin{remark}[Composite $N$ and periodicity]
+For prime $N$ every tiling is periodic modulo $NL$ \cite[Theorem~16]{HK}. For composite $N$ the set $\Sigma_d$ can be infinite: for $d=5$, $N=21$ it contains $(1,\zeta_3,\zeta_3^2,\eta,\eta)$ for every $\eta\in\T$. The proof above does not use periodicity and does not give it.
+\end{remark}
+
+\begin{remark}[Other $N$]
+If $N$ has three different prime factors, or $N=p^aq^c$ with $a+c\ge3$, the proof of Lemma~\ref{l:type}(b) does not work, and we have no classification of the points of $\Sigma_d$ by types.
+\end{remark}
+
+\section{A finite proof for \texorpdfstring{$n=6$}{n = 6}}\label{s:sat}
+
+For $n=6$, $N=43$ is prime and the nonexistence is a known consequence of \cite{HK} and \cite{Kov}. It also has a computer proof that is independent of the arguments above. For $v\in L$ let the \emph{level} of $v$ be the sum of its positive coordinates, so $\Lambda$ consists of the vectors of level at most $1$ and $\Lambda-\Lambda$ of those of level at most $2$. Consider the following problem.
+
+\smallskip
+\noindent $B(d)$: \emph{find a set $S$ of vectors of level $3$ in $A_{d-1}$ such that for every $a$ of level $2$ exactly one element of $S$ is in $a+\Lambda$, and for every $x$ of level $3$ at most one element of $S$ is in $x+\Lambda$.}
+
+\smallskip
+If $T\ni0$ is a $1$-perfect code, then $T$ contains no vector of level $1$ or $2$. A vector $a$ of level $2$ is not in $\Lambda$, so the unique $t\in T$ with $a\in t+\Lambda$ has level $3$. As $\Lambda=-\Lambda$, the vectors of level $3$ in $T$ solve $B(d)$.
+
+$B(7)$ has no solution. As a satisfiability problem it has $2\,562$ variables and $154\,812$ clauses (\texttt{gen-cnf.py}). CaDiCaL~1.9.5 finds it unsatisfiable in about one minute and writes a DRAT proof of $161$~MB, which \texttt{drat-trim} verifies. The proof file is not in the repository; the commands to regenerate it are in \texttt{code/README.md}. As a control, $B(6)$ and $B(8)$, from the same generator, are satisfiable, as they must be, since $5$ and $7$ are prime powers.
+
+\section{Numerical controls}\label{s:ctl}
+
+The proof does not depend on the following checks. They are done by the programs in \texttt{code/}; those with complex numbers use floating point.
+\begin{itemize}
+\item \texttt{mann-table.py}: for $n\le1999$ Corollary~\ref{c:mann} excludes $758$ values of $n$. Among the $159$ prime powers $n$ in this range for which $N$ is of the form required in Theorem~\ref{t:U} it excludes none, as it must be. That $-1$ is a power of $\ell$ modulo $p'^b$ was checked for $b=1,2,3$ for all pairs $(p',\ell)$ that occur.
+\item \texttt{singer-control.py}: for cyclic planar difference sets of orders $2,3,4,5,7,8,9$ all non-trivial characters are in $\Sigma_d$, have a type, and satisfy Lemma~\ref{l:alpha}. For $N=21,57,91$ the characters with $F_\xi(q)\ne0$ are those of order $q$, and they are of type $q$ only.
+\item \texttt{sigma-exhaust.py}: all points of $\Sigma_d$ whose coordinates are $m$-th roots of unity, for $d=5$ and $m=21,42,63,84,105,126$ ($45$, $171$, $101$, $332$, $157$, $493$ points), and for $d=4$ and $d=3$ and several $m$. Each has a type and satisfies \eqref{e:type} and Lemma~\ref{l:alpha}.
+\item \texttt{finite-tilings.py}: analogues of Lemma~\ref{l:dil} and Proposition~\ref{p:V} for all tilings of $\Z_m$ by a set of given size, for ten pairs of $m\le27$ and sizes $4$, $6$, $8$, $9$ ($12\,493$ tilings); no exceptions.
+\item \texttt{sigma-points.py}: the explicit points of $\Sigma_5$, $\Sigma_{19}$ and $\Sigma_{29}$ mentioned above.
+\end{itemize}
+
+\section{Open questions}
+\begin{enumerate}
+\item Is there a nonlinear $1$-perfect code in $A_{18}$, and in particular a tiling of $\Z_7^{18}$ as in Remark~\ref{r:18}? The same question is open to us for $n=28,36,44,45,48,52,56$.
+\item Is there an analogue of Theorem~\ref{t:U} when $N$ has three prime factors, or when $N=p^aq^c$ with $a+c\ge3$? The first cases are $n=46$ and $n=22$.
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\bibitem{Gor} D.~M.~Gordon, The prime power conjecture is true for $n<2{,}000{,}000$, \emph{Electron. J. Combin.} 1 (1994), R6 (abstract only).
+\bibitem{HK} P.~Horak and D.~Kim, Algebraic method in tilings, \href{https://arxiv.org/abs/1603.00051}{arXiv:1603.00051}.
+\bibitem{Kov} M.~Kova\v cevi\'c, Sidon sets, difference sets, and codes in $A_n$ lattices, \href{https://arxiv.org/abs/1409.5276}{arXiv:1409.5276}.
+\bibitem{LL} T.~Y.~Lam and K.~H.~Leung, On vanishing sums for roots of unity, \href{https://arxiv.org/abs/math/9511209}{arXiv:math/9511209}.
+\bibitem{Sze} M.~Szegedy, Algorithms to tile the infinite grid with finite clusters, \emph{Proc. 39th IEEE Symposium on Foundations of Computer Science (FOCS)} (1998), 137--147 (not read; quoted from \cite{HK}).
+\bibitem{TZ} Tan and Zhang, preprint, 2026, \href{https://arxiv.org/abs/2609.26576}{arXiv:2609.26576} (abstract only).
+\bibitem{Zho} W.~Zhou, Spectrality of prime size tiles, \href{https://arxiv.org/abs/2509.23752}{arXiv:2509.23752} (abstract only).
+\end{thebibliography}
+
+\end{document}

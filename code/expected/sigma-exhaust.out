@@ -1,0 +1,66 @@
+d=5 N=21 m=21: 45 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 3 types (3,) F(p)!=0 at (3,) : 3
+    order 7 types (7,) F(p)!=0 at (7,) : 8
+    order 21 types (3,) F(p)!=0 at (3,) : 24
+    order 21 types (3, 7) F(p)!=0 at () : 10
+d=5 N=21 m=42: 171 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 3 types (3,) F(p)!=0 at (3,) : 3
+    order 6 types (3,) F(p)!=0 at (3,) : 12
+    order 7 types (7,) F(p)!=0 at (7,) : 8
+    order 21 types (3,) F(p)!=0 at (3,) : 24
+    order 21 types (3, 7) F(p)!=0 at () : 10
+    order 42 types (3,) F(p)!=0 at (3,) : 114
+d=5 N=21 m=63: 101 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 3 types (3,) F(p)!=0 at (3,) : 3
+    order 7 types (7,) F(p)!=0 at (7,) : 8
+    order 9 types (3,) F(p)!=0 at (3,) : 8
+    order 21 types (3,) F(p)!=0 at (3,) : 24
+    order 21 types (3, 7) F(p)!=0 at () : 10
+    order 63 types (3,) F(p)!=0 at (3,) : 48
+d=5 N=21 m=84: 332 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 3 types (3,) F(p)!=0 at (3,) : 3
+    order 6 types (3,) F(p)!=0 at (3,) : 12
+    order 7 types (7,) F(p)!=0 at (7,) : 8
+    order 12 types (3,) F(p)!=0 at (3,) : 23
+    order 21 types (3,) F(p)!=0 at (3,) : 24
+    order 21 types (3, 7) F(p)!=0 at () : 10
+    order 42 types (3,) F(p)!=0 at (3,) : 114
+    order 84 types (3,) F(p)!=0 at (3,) : 138
+d=5 N=21 m=105: 157 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 3 types (3,) F(p)!=0 at (3,) : 3
+    order 7 types (7,) F(p)!=0 at (7,) : 8
+    order 15 types (3,) F(p)!=0 at (3,) : 16
+    order 21 types (3,) F(p)!=0 at (3,) : 24
+    order 21 types (3, 7) F(p)!=0 at () : 10
+    order 105 types (3,) F(p)!=0 at (3,) : 96
+d=5 N=21 m=126: 493 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 3 types (3,) F(p)!=0 at (3,) : 3
+    order 6 types (3,) F(p)!=0 at (3,) : 12
+    order 7 types (7,) F(p)!=0 at (7,) : 8
+    order 9 types (3,) F(p)!=0 at (3,) : 8
+    order 18 types (3,) F(p)!=0 at (3,) : 38
+    order 21 types (3,) F(p)!=0 at (3,) : 24
+    order 21 types (3, 7) F(p)!=0 at () : 10
+    order 42 types (3,) F(p)!=0 at (3,) : 114
+    order 63 types (3,) F(p)!=0 at (3,) : 48
+    order 126 types (3,) F(p)!=0 at (3,) : 228
+d=4 N=13 m=13: 16 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 13 types (13,) F(p)!=0 at (13,) : 16
+d=4 N=13 m=26: 16 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 13 types (13,) F(p)!=0 at (13,) : 16
+d=4 N=13 m=39: 16 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 13 types (13,) F(p)!=0 at (13,) : 16
+d=4 N=13 m=52: 16 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 13 types (13,) F(p)!=0 at (13,) : 16
+d=4 N=13 m=78: 16 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 13 types (13,) F(p)!=0 at (13,) : 16
+d=3 N=7 m=7: 6 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 7 types (7,) F(p)!=0 at (7,) : 6
+d=3 N=7 m=14: 6 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 7 types (7,) F(p)!=0 at (7,) : 6
+d=3 N=7 m=21: 6 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 7 types (7,) F(p)!=0 at (7,) : 6
+d=3 N=7 m=42: 6 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 7 types (7,) F(p)!=0 at (7,) : 6
+d=3 N=7 m=49: 6 points of Sigma_d in mu_m^d (multisets containing 1); violations=0
+    order 7 types (7,) F(p)!=0 at (7,) : 6

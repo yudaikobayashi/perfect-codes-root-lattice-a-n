@@ -1,0 +1,42 @@
+n = 6, N = 43 = 43: EXCLUDED, p' = 43, l = 2
+n = 10, N = 111 = 3 * 37: EXCLUDED, p' = 3, l = 2
+n = 12, N = 157 = 157: EXCLUDED, p' = 157, l = 3
+n = 14, N = 211 = 211: EXCLUDED, p' = 211, l = 2
+n = 15, N = 241 = 241: EXCLUDED, p' = 241, l = 3
+n = 18, N = 343 = 7^3: test does not apply
+n = 20, N = 421 = 421: EXCLUDED, p' = 421, l = 5
+n = 21, N = 463 = 463: EXCLUDED, p' = 463, l = 3
+n = 22, N = 507 = 3 * 13^2: not covered by the theorem
+n = 24, N = 601 = 601: test does not apply
+n = 26, N = 703 = 19 * 37: EXCLUDED, p' = 19, l = 2
+n = 28, N = 813 = 3 * 271: test does not apply
+n = 30, N = 931 = 7^2 * 19: not covered by the theorem
+n = 33, N = 1123 = 1123: EXCLUDED, p' = 1123, l = 3
+n = 34, N = 1191 = 3 * 397: EXCLUDED, p' = 3, l = 2
+n = 35, N = 1261 = 13 * 97: EXCLUDED, p' = 13, l = 5
+n = 36, N = 1333 = 31 * 43: test does not apply
+n = 38, N = 1483 = 1483: EXCLUDED, p' = 1483, l = 2
+n = 39, N = 1561 = 7 * 223: EXCLUDED, p' = 7, l = 3
+n = 40, N = 1641 = 3 * 547: EXCLUDED, p' = 3, l = 2
+n = 42, N = 1807 = 13 * 139: EXCLUDED, p' = 13, l = 2
+n = 44, N = 1981 = 7 * 283: test does not apply
+n = 45, N = 2071 = 19 * 109: test does not apply
+n = 46, N = 2163 = 3 * 7 * 103: not covered by the theorem
+n = 48, N = 2353 = 13 * 181: test does not apply
+n = 50, N = 2551 = 2551: test does not apply
+n = 51, N = 2653 = 7 * 379: EXCLUDED, p' = 7, l = 3
+n = 52, N = 2757 = 3 * 919: test does not apply
+n = 54, N = 2971 = 2971: EXCLUDED, p' = 2971, l = 2
+n = 55, N = 3081 = 3 * 13 * 79: not covered by the theorem
+n = 56, N = 3193 = 31 * 103: test does not apply
+n = 57, N = 3307 = 3307: EXCLUDED, p' = 3307, l = 3
+n = 58, N = 3423 = 3 * 7 * 163: not covered by the theorem
+
+excluded, N prime:     [6, 12, 14, 15, 20, 21, 33, 38, 54, 57]
+excluded, N composite: [10, 26, 34, 35, 39, 40, 42, 51]
+covered, not excluded: [18, 24, 28, 36, 44, 45, 48, 50, 52, 56]
+not covered:           [22, 30, 46, 55, 58]
+
+d <= 2000: 758 values of n excluded
+control: 159 prime powers n covered, excluded among them (must be []): []
+control: failures of -1 in <l> mod p'^b (must be 0): 0

@@ -1,0 +1,5 @@
+d=5 curve (1,w,w^2,a,a): d=5 N=21 max error below 1e-9 for r<3000 coprime to N: True ; F(p) at p|N: {3: 0.765, 7: 0.0}
+d=5 order 7 (1,1,z,z^2,z^4): d=5 N=21 max error below 1e-9 for r<3000 coprime to N: True ; F(p) at p|N: {3: 0.0, 7: 21.0}
+d=5 found numerically (1,-1,a,a w^2,-a w): d=5 N=21 max error below 1e-9 for r<3000 coprime to N: True ; F(p) at p|N: {3: -3.0, 7: 0.0}
+d=19 (N=343): 3x{z^2,z^4,z^5,z^6} + eta*mu_7: d=19 N=343 max error below 1e-9 for r<3000 coprime to N: True ; F(p) at p|N: {7: 285.463}
+d=29 (N=813): 1^13, w^9, (w^2)^7: d=29 N=813 max error below 1e-9 for r<3000 coprime to N: True ; F(p) at p|N: {3: 813.0, 271: 0.0}
